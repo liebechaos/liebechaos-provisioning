@@ -5,7 +5,7 @@ volumes:
 
 services:
   app:
-    image: rocketchat/rocket.chat:9.0.0
+    image: rocketchat/rocket.chat:9.0.2
     container_name: rocketchat-app
     depends_on:
       - db
@@ -26,7 +26,7 @@ services:
       - 127.0.0.1:3000:3000
 
   db:
-    image: mongo:8.0.38
+    image: mongo:8.0.40
     container_name: rocketchat-db
     restart: always
     logging:

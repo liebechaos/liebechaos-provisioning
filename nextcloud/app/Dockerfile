@@ -1,4 +1,4 @@
-FROM nextcloud:35.0.3-apache
+FROM nextcloud:35.0.4-apache
 
 RUN apt-get update && apt-get install -y \
     supervisor \

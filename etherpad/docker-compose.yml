@@ -5,7 +5,7 @@ volumes:
 
 services:
   app:
-    image: etherpad/etherpad:3.3.17
+    image: etherpad/etherpad:3.5.0
     container_name: etherpad-app
     restart: always
     logging:

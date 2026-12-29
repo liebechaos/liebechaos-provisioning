@@ -11,7 +11,7 @@ networks:
 
 services:
   db:
-    image: mariadb:10.11.19
+    image: mariadb:10.11.20
     container_name: nextcloud-db
     restart: always
     logging:
